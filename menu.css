@@ -1,0 +1,29 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+    font-size: 25px;;
+}
+
+body {
+    background-color: grey;
+}
+
+.tela {
+    display: flex;
+    padding: 20px;
+    background-color: black;
+}
+header {
+    justify-content: start;
+    color: white;
+}
+
+.links {
+    display:flex;
+    margin-left: 700px;
+    gap: 20px;
+}
+
+

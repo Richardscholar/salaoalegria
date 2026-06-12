@@ -1,0 +1,49 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+    font-size: 25px;;
+}
+
+body {
+    background-color: grey;
+}
+
+.tela {
+    display: flex;
+    padding: 20px;
+    background-color: black;
+}
+header {
+    justify-content: start;
+    color: white;
+}
+
+.conteudo{
+    display: flex;  
+    justify-content: center;  
+    background-color: white;
+    margin: 150px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.conteudo input {
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 30px;
+    width: 500px;
+}
+
+.conteudo button {
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.conteudo button:hover {
+    border-radius: 10px;
+    color: white;
+    background-color: grey;
+    cursor: pointer;
+}
